@@ -1,11 +1,11 @@
 :root {
-    /* colors */
+    /* Colors */
     --color-primary: #242527;
     --color-background: #FAF9F4;
     --color-border: #73767D;
     --color-secondary-text: #585B5F;
     
-    /* typography */
+    /* Typography */
     --font-primary: 'Geist Mono', monospace;
     --font-size-base: 16px;
     --font-size-heading: 18px;
@@ -13,7 +13,7 @@
     --font-size-small: 14px;
     --font-size-tiny: 10px;
     
-    /* spacing */
+    /* Spacing */
     --spacing-xs: 10px;
     --spacing-sm: 12px;
     --spacing-md: 15px;
@@ -22,7 +22,7 @@
     --spacing-2xl: 30px;
     --spacing-3xl: 40px;
     
-    /* letter spacing */
+    /* Letter spacing */
     --letter-spacing-wide: 0.15em;
     --letter-spacing-wider: 0.22em;
     --letter-spacing-ultra: 0.96em;
@@ -166,20 +166,20 @@ body {
 }
 
 /* Reusable section styles */
-.totd {
+.section {
     padding: 0 var(--spacing-sm);
     display: flex;
     gap: var(--spacing-md);
 }
 
-.totd-content {
+.section-content {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-md);
     width: 100%;
 }
 
-.totd-heading {
+.section-heading {
     font-family: var(--font-primary);
     font-weight: 601;
     font-size: var(--font-size-heading);
@@ -188,7 +188,7 @@ body {
     letter-spacing: var(--letter-spacing-wider);
 }
 
-.totd-text {
+.section-text {
     font-size: var(--font-size-base);
 }
 
@@ -200,7 +200,7 @@ body {
     color: var(--color-primary);
 }
 
-/* TOTD specific styles - uses totd classes */
+/* TOTD specific styles - uses section classes */
 
 
 .blogs-section {
