@@ -111,7 +111,7 @@ body {
     max-width: 323px;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 608px) {
     .logo {
         flex-direction: row;
         align-items: baseline;
@@ -294,10 +294,4 @@ body {
     color: #242527;
     text-decoration: underline;
     text-decoration-color: #242527;
-}
-
-.footer {
-    height: 132px;
-    background: #242527;
-    margin-top: 40px;
 }
