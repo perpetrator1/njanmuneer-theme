@@ -194,7 +194,64 @@ body {
     font-size: 16px;
 }
 
-.recent-blogs,
+.recent-blogs {
+    padding: 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.recent-blogs-heading {
+    font-family: 'Geist Mono', monospace;
+    font-weight: 601;
+    font-size: 18px;
+    color: #FAF9F4;
+    background: #242527;
+    letter-spacing: 0.22em;
+}
+
+.recent-blogs-content {
+    height: auto;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #73767D;
+}
+
+.blog-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.blog-heading {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.blog-description {
+    font-size: 14px;
+    color: #585B5F;
+}
+
+.blog-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.blog-date,
+.blog-time {
+    font-size: 16px;
+    font-weight: 500;
+    color: #585B5F;
+}
+
+.blog-dot {
+    width: 4px;
+    height: 4px;
+}
+
 .get-in-touch {
     background: #585B5F;
     height: 302px;
