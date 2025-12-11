@@ -253,8 +253,47 @@ body {
 }
 
 .get-in-touch {
-    background: #585B5F;
-    height: 302px;
+    padding: 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 24px;
+}
+
+.get-in-touch-heading {
+    font-family: 'Geist Mono', monospace;
+    font-weight: 601;
+    font-size: 18px;
+    color: #FAF9F4;
+    background: #242527;
+    letter-spacing: 0.22em;
+}
+
+.get-in-touch-description {
+    font-size: 16px;
+}
+
+.get-in-touch-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 16px;
+}
+
+.contact-link {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+}
+
+.contact-label {
+    font-weight: 500;
+}
+
+.contact-value {
+    color: #242527;
+    text-decoration: underline;
+    text-decoration-color: #242527;
 }
 
 .footer {
