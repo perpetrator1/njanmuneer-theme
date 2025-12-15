@@ -69,6 +69,7 @@ body {
     width: auto;
     height: 66px;
     display: flex;
+    padding: 0 var(--spacing-xs);
     justify-content: center;
     align-items: center;
     font-size: 18px;
@@ -116,4 +117,28 @@ body {
     text-align: right;
     cursor: pointer;
     color: var(--color-primary);
+}
+
+.body-outer {
+    width: 100%;
+    padding: 0 var(--spacing-xs);
+    display: flex;
+}
+
+.body-container {
+    width: 100%;
+    max-width: 840px;
+    border-left: 1px solid var(--color-border);
+    border-right: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.read-more-wrapper {
+    width: 100%;
+    max-width: 840px;
+    padding: 8px 0px;
+    display: flex;
+    justify-content: flex-end;
 }
