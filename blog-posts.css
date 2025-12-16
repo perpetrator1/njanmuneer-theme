@@ -65,6 +65,13 @@
     font-size: var(--font-size-base);
     font-weight: 500;
     color: var(--color-primary);
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+}
+
+.blog-title:hover {
+    text-decoration: underline;
 }
 
 .blog-excerpt {
