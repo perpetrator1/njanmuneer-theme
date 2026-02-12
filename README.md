@@ -502,5 +502,5 @@ Created by [Muneer](https://njanmuneer.neocities.org/)
 
 ## Support
 
-- **Issues:** [GitHub Issues](https://github.com/perpetrator1/hugo-starter-kit/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/perpetrator1/hugo-starter-kit/discussions)
+- **Issues:** [Gilab Issues](https://gitlab.com/perpetrator1/njanmuneer-theme/issues)
+- **Discussions:** [Gitlab Discussions](https://gitlab.com/perpetrator1/njanmuneer-theme/discussions)
