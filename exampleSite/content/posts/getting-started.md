@@ -13,7 +13,7 @@ You can install this theme in three ways:
 ### Git Submodule
 
 ```
-git submodule add https://github.com/perpetrator1/hugo-starter-kit.git themes/hugo-starter-kit
+git submodule add https://github.com/perpetrator1/njanmuneer-theme.git themes/njanmuneer-theme
 ```
 
 ### Hugo Module
@@ -23,7 +23,7 @@ Add to your `hugo.toml`:
 ```
 [module]
   [[module.imports]]
-    path = "github.com/perpetrator1/hugo-starter-kit"
+    path = "github.com/perpetrator1/njanmuneer-theme"
 ```
 
 ### Direct Download

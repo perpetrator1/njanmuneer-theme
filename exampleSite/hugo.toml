@@ -1,7 +1,7 @@
 baseURL = "https://example.com/"
 languageCode = "en-us"
 title = "Starter Kit"
-theme = "hugo-starter-kit"
+theme = "njanmuneer-theme"
 
 [pagination]
 pagerSize = 10

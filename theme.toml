@@ -3,9 +3,9 @@
 
 name = "Starter Kit"
 license = "MIT"
-licenselink = "https://github.com/perpetrator1/hugo-starter-kit/blob/main/LICENSE"
+licenselink = "https://github.com/perpetrator1/njanmuneer-theme/blob/main/LICENSE"
 description = "A minimal, monospace Hugo theme with dark mode, blog, and journal support"
-homepage = "https://github.com/perpetrator1/hugo-starter-kit/"
+homepage = "https://github.com/perpetrator1/njanmuneer-theme/"
 demosite = ""
 tags = [
   "responsive",

@@ -26,7 +26,7 @@ A minimal, monospace Hugo theme with dark mode toggle, blog posts, and daily jou
 
 1. **Clone or download the theme:**
    ```bash
-   git clone https://github.com/perpetrator1/hugo-starter-kit.git my-website
+   git clone https://github.com/perpetrator1/njanmuneer-theme.git my-website
    cd my-website
    ```
 
@@ -51,18 +51,18 @@ A minimal, monospace Hugo theme with dark mode toggle, blog posts, and daily jou
 
 2. **Add the theme as a Git submodule:**
    ```bash
-   git submodule add https://github.com/perpetrator1/hugo-starter-kit.git themes/hugo-starter-kit
+   git submodule add https://github.com/perpetrator1/njanmuneer-theme.git themes/njanmuneer-theme
    ```
 
 3. **Update your `hugo.toml` or `config.toml`:**
    ```toml
-   theme = "hugo-starter-kit"
+   theme = "njanmuneer-theme"
    ```
 
 4. **Copy example content and configuration:**
    ```bash
-   cp -r themes/hugo-starter-kit/exampleSite/content/* content/
-   cp themes/hugo-starter-kit/exampleSite/hugo.toml hugo.toml
+   cp -r themes/njanmuneer-theme/exampleSite/content/* content/
+   cp themes/njanmuneer-theme/exampleSite/hugo.toml hugo.toml
    ```
 
 5. **Start the server:**
@@ -81,17 +81,17 @@ A minimal, monospace Hugo theme with dark mode toggle, blog posts, and daily jou
 2. **Add the theme:**
    ```bash
    git init
-   git submodule add https://github.com/perpetrator1/hugo-starter-kit.git themes/hugo-starter-kit
+   git submodule add https://github.com/perpetrator1/njanmuneer-theme.git themes/njanmuneer-theme
    ```
 
 3. **Copy the example configuration:**
    ```bash
-   cp themes/hugo-starter-kit/exampleSite/hugo.toml hugo.toml
+   cp themes/njanmuneer-theme/exampleSite/hugo.toml hugo.toml
    ```
 
 4. **Copy example content:**
    ```bash
-   cp -r themes/hugo-starter-kit/exampleSite/content/* content/
+   cp -r themes/njanmuneer-theme/exampleSite/content/* content/
    ```
 
 5. **Start developing:**
@@ -109,7 +109,7 @@ Edit `hugo.toml` in your site root:
 baseURL = "https://yourdomain.com/"
 languageCode = "en-us"
 title = "Your Site Title"
-theme = "hugo-starter-kit"
+theme = "njanmuneer-theme"
 
 [pagination]
 pagerSize = 10  # Number of posts per page
@@ -457,9 +457,9 @@ If you're modifying the theme itself:
 
 ### Theme not found
 
-**Issue:** `theme "hugo-starter-kit" not found`
+**Issue:** `theme "njanmuneer-theme" not found`
 
-**Solution:** Ensure the theme is in `themes/hugo-starter-kit/` and your config has `theme = "hugo-starter-kit"`
+**Solution:** Ensure the theme is in `themes/njanmuneer-theme/` and your config has `theme = "njanmuneer-theme"`
 
 ### Icons not displaying
 
