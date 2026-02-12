@@ -1,0 +1,24 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ .Title }} | {{ .Site.Title }}</title>
+{{ partial "meta.html" . }}
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<script>
+    // Dark mode initialization - runs synchronously before CSS loads to avoid flash
+    (function () {
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            document.documentElement.classList.add('dark-mode');
+        } else if (savedTheme === 'light') {
+            document.documentElement.classList.add('light-mode');
+        } else {
+            // Default to light mode if no preference is saved
+            document.documentElement.classList.add('light-mode');
+        }
+    })();
+</script>
+{{ $style := resources.Get "css/style.css" }}
+{{ if $style }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ end }}
+{{ partial "extend_head.html" . }}

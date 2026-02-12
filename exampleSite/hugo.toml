@@ -1,0 +1,110 @@
+baseURL = "https://example.com/"
+languageCode = "en-us"
+title = "Starter Kit"
+theme = "hugo-starter-kit"
+
+[pagination]
+pagerSize = 10
+
+[frontmatter]
+date = ["date", ":fileModTime", ":default"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# =============================================================================
+# Theme Configuration
+# =============================================================================
+[params]
+  # Homepage greeting (top-right corner)
+  greeting = "HELOOO"
+  greetingEmoji = ":)"
+
+  # Your tagline shown in the hero section
+  tagline = "FULL TIME PONDERER, PART TIME DEVELOPER & DESIGNER"
+
+  # Greeting text shown on single post pages
+  singlePageGreeting = "I BE PONDERING :3"
+
+  # Greeting text shown on list/archive pages
+  listPageGreeting = "I BE WRIT'N (˵ ͡° ͜ʖ ͡°˵)"
+
+  # Year your site was established (shown in footer)
+  since = 2025
+
+  # Content section names (must match your content/ directory names)
+  postsSection = "posts"
+  journalSection = "journal"
+
+  # About page filename (in content/)
+  aboutPage = "about-me.md"
+
+  # Default OG image for social sharing (absolute URL)
+  defaultImage = "https://example.com/images/og-image.png"
+
+  # Contact section description
+  contactDescription = "I don't check my mail that often so if you have something casual to talk I'd really appreciate you sending me a hi on telegram."
+
+  # ---------------------------------------------------------------------------
+  # Section headings (shown on homepage)
+  # ---------------------------------------------------------------------------
+  [params.sections]
+    about = "ABOUT ME"
+    journal = "THOUGHT OF THE DAY"
+    recentPosts = "RECENT BLOGS"
+    contact = "GET IN TOUCH"
+
+  # ---------------------------------------------------------------------------
+  # License (shown in footer)
+  # ---------------------------------------------------------------------------
+  [params.license]
+    name = "MIT"
+    url = "https://opensource.org/licenses/MIT"
+
+  # ---------------------------------------------------------------------------
+  # Social links (shown in footer, icon files must exist in /images/icons/)
+  # ---------------------------------------------------------------------------
+  [[params.social]]
+    name = "Bluesky"
+    url = "https://bsky.app/profile/example.bsky.social"
+    icon = "bluesky.svg"
+
+  [[params.social]]
+    name = "Mastodon"
+    url = "https://mastodon.social/@example"
+    icon = "mastodon.svg"
+
+  [[params.social]]
+    name = "GitHub"
+    url = "https://github.com/example"
+    icon = "github.svg"
+
+  [[params.social]]
+    name = "LinkedIn"
+    url = "https://www.linkedin.com/in/example"
+    icon = "linkedin.svg"
+
+  [[params.social]]
+    name = "RSS"
+    url = "/posts/index.xml"
+    icon = "rss.svg"
+
+  [[params.social]]
+    name = "Instagram"
+    url = "https://www.instagram.com/example"
+    icon = "instagram.svg"
+
+  # ---------------------------------------------------------------------------
+  # Contact links (shown on homepage contact section)
+  # ---------------------------------------------------------------------------
+  [[params.contact]]
+    label = "Mail Me"
+    value = "hello@example.com"
+    url = "mailto:hello@example.com"
+
+  [[params.contact]]
+    label = "Telegram"
+    value = "@example"
+    url = "https://t.me/example"

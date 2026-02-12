@@ -1,0 +1,47 @@
+{{ define "head_css" }}
+{{ $style := resources.Get "css/blog-posts.css" }}
+{{ if $style }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ end }}
+{{ end }}
+
+{{ define "main" }}
+<div class="blog-header">
+    <div class="theme-toggle">
+        <img src="/images/weird-circle.svg" alt="theme toggle">
+    </div>
+    <a href="/" class="greeting">{{ .Site.Params.listPageGreeting | default "ALL POSTS" }}</a>
+</div>
+<div class="blogs-section">
+    <div class="blog-section-heading-wrapper">
+        <div class="blog-section-heading">{{ .Title | upper }}</div>
+    </div>
+
+    {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
+    {{ range $index, $element := $paginator.Pages }}
+    <div class="blog-list">
+        <div class="blog-card">
+            <a href="{{ .RelPermalink }}" class="blog-title">{{ .Title }}</a>
+            <div class="blog-excerpt">{{ .Summary | truncate 200 }}</div>
+            <div class="blog-meta">
+                <div class="blog-date">{{ .Date.Format "02 Jan 2006" | upper }}</div>
+                <span class="meta-separator">/</span>
+                <div class="blog-read-time">{{ .ReadingTime }} {{ i18n "minuteRead" }}</div>
+                {{ if and (eq $index 0) (eq $paginator.PageNumber 1) }}
+                <span class="meta-separator">/</span>
+                <span class="meta-tag">{{ i18n "latest" }}</span>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+    {{ end }}
+</div>
+{{ end }}
+
+{{ define "pagination" }}
+<div class="read-more-wrapper">
+    {{ if .Paginator.HasNext }}
+    <div class="read-more"><a href="{{ .Paginator.Next.URL }}">{{ i18n "nextPage" }}</a></div>
+    {{ end }}
+</div>
+{{ end }}

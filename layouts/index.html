@@ -1,0 +1,111 @@
+{{ define "head_css" }}
+{{ $style := resources.Get "css/landing.css" }}
+{{ if $style }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ end }}
+{{ end }}
+
+{{ define "main" }}
+<div class="header">
+    <div class="header-bar">
+        <div class="theme-toggle">
+            <img src="/images/weird-circle.svg" alt="dark theme circle">
+        </div>
+        <div class="greeting">
+            <span class="greeting-text">{{ .Site.Params.greeting | default "HELLO" }}</span><span
+                class="greeting-emoji"> {{ .Site.Params.greetingEmoji | default ":)" }}</span>
+        </div>
+    </div>
+    <div class="hero-section">
+        <div class="hero-inner">
+            <div class="corner-decorations-top">
+                <img src="/images/shapes/top-left.svg" alt="top left">
+                <img src="/images/shapes/top-right.svg" alt="top right">
+            </div>
+            <div class="hero-content">
+                <div class="logo">
+                    <div class="hero-title">{{ .Site.Title | upper }}</div>
+                </div>
+                <div class="tagline">
+                    {{ .Site.Params.tagline | default "YOUR TAGLINE HERE" }}
+                </div>
+            </div>
+            <div class="corner-decorations-bottom">
+                <img src="/images/shapes/bottom-left.svg" alt="bottom left">
+                <img src="/images/shapes/bottom-right.svg" alt="bottom right">
+            </div>
+        </div>
+    </div>
+</div>
+
+{{- $aboutPage := .Site.Params.aboutPage | default "about-me.md" -}}
+{{- with .Site.GetPage $aboutPage }}
+<div class="section">
+    <div class="section-content">
+        <div class="section-heading">{{ $.Site.Params.sections.about | default "ABOUT ME" }}</div>
+        <div class="section-text">
+            {{ .Summary | truncate 300 }}
+        </div>
+        <div class="read-more"><a href="{{ .RelPermalink }}">{{ i18n "whoAmI" }}</a></div>
+    </div>
+</div>
+{{ end }}
+
+{{- $journalSection := .Site.Params.journalSection | default "journal" -}}
+{{- $journalPages := where .Site.RegularPages "Section" $journalSection -}}
+{{ if $journalPages }}
+<div class="section">
+    <div class="section-content">
+        <div class="section-heading">{{ .Site.Params.sections.journal | default "THOUGHT OF THE DAY" }}</div>
+        <div class="section-text">
+            {{ range first 1 $journalPages }}
+            {{ .Content }}
+            {{ end }}
+        </div>
+        <div class="read-more"><a href="/{{ $journalSection }}/">{{ i18n "journalArchive" }}</a></div>
+    </div>
+</div>
+{{ end }}
+
+{{- $postsSection := .Site.Params.postsSection | default "posts" -}}
+{{- $postPages := where .Site.RegularPages "Section" $postsSection -}}
+{{ if $postPages }}
+<div class="blogs-section">
+    <div class="section-heading">{{ .Site.Params.sections.recentPosts | default "RECENT BLOGS" }}</div>
+
+    {{ range $index, $element := first 3 $postPages }}
+    <div class="blog-list">
+        <div class="blog-card">
+            <a href="{{ .RelPermalink }}" class="blog-title">{{ .Title }}</a>
+            <div class="blog-excerpt">{{ .Summary | truncate 210 }}</div>
+            <div class="blog-meta">
+                <div class="blog-date">{{ .Date.Format "02 Jan 2006" | upper }}</div>
+                <span style="color: var(--color-secondary-text);">/</span>
+                <div class="blog-read-time">{{ .ReadingTime }} {{ i18n "minuteRead" }}</div>
+                {{ if eq $index 0 }}
+                <span style="color: var(--color-secondary-text);">/</span>
+                <span class="meta-tag">{{ i18n "latest" }}</span>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+    {{ end }}
+
+    <div class="read-more"><a href="/{{ $postsSection }}/">{{ i18n "moreBlogs" }}</a></div>
+</div>
+{{ end }}
+
+{{ with .Site.Params.contact }}
+<div class="contact-section">
+    <div class="section-heading">{{ $.Site.Params.sections.contact | default "GET IN TOUCH" }}</div>
+    {{ with $.Site.Params.contactDescription }}
+    <div class="section-text">{{ . }}</div>
+    {{ end }}
+    <div class="contact-links">
+        {{ range $.Site.Params.contact }}
+        <p>{{ .label }}: <a href="{{ .url }}" class="contact-value link-underlined" target="_blank">{{ .value }}</a></p>
+        {{ end }}
+    </div>
+</div>
+{{ end }}
+{{ end }}

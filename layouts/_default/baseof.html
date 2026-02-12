@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+
+<head>
+    {{ partial "head.html" . }}
+    {{ block "head_css" . }}{{ end }}
+</head>
+
+<body>
+    <div class="body-outer">
+        <div class="body-container">
+            {{ block "main" . }}{{ end }}
+        </div>
+    </div>
+    {{ partial "footer.html" . }}
+    {{ partial "theme-toggle.html" . }}
+</body>
+
+</html>

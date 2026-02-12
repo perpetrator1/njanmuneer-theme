@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hello on Starter Kit</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in Hello on Starter Kit</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 18 Dec 2025 09:00:00 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>journal-entry-3</title>
+      <link>http://localhost:1313/journal/entry-3/</link>
+      <pubDate>Thu, 18 Dec 2025 09:00:00 +0530</pubDate>
+      <guid>http://localhost:1313/journal/entry-3/</guid>
+      <description>&lt;p&gt;Started reading about the history of monospace fonts. Turns out typewriters are the reason we have them. Every key needed the same width so the carriage could advance uniformly. What started as a mechanical constraint became an aesthetic choice. I love that.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>journal-entry-2</title>
+      <link>http://localhost:1313/journal/entry-2/</link>
+      <pubDate>Wed, 17 Dec 2025 14:15:00 +0530</pubDate>
+      <guid>http://localhost:1313/journal/entry-2/</guid>
+      <description>&lt;p&gt;Rain and chai. That&amp;rsquo;s it. That&amp;rsquo;s the thought of the day.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>journal-entry-1</title>
+      <link>http://localhost:1313/journal/entry-1/</link>
+      <pubDate>Tue, 16 Dec 2025 10:30:00 +0530</pubDate>
+      <guid>http://localhost:1313/journal/entry-1/</guid>
+      <description>&lt;p&gt;Sometimes the best code is the code you don&amp;rsquo;t write. Spent the afternoon refactoring and ended up deleting more lines than I added. It felt like cleaning a messy room — cathartic.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Getting Started with Hugo Starter Kit</title>
+      <link>http://localhost:1313/posts/getting-started/</link>
+      <pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/getting-started/</guid>
+      <description>&lt;p&gt;Welcome to the Hugo Starter Kit theme! This post will walk you through the basics of getting your site up and running.&lt;/p&gt;&#xA;&lt;h2 class=&#34;blog-heading-2&#34;&gt;&#xA;    Installation&#xA;&lt;/h2&gt;&lt;p&gt;You can install this theme in three ways:&lt;/p&gt;&#xA;&lt;h3 class=&#34;blog-heading-3&#34;&gt;&#xA;    Git Submodule&#xA;&lt;/h3&gt;&lt;div class=&#34;blog-section-code&#34;&gt;&#xA;    &lt;div class=&#34;blog-section-code-text&#34;&gt;git submodule add https://github.com/perpetrator1/hugo-starter-kit.git themes/hugo-starter-kit&lt;/div&gt;&#xA;    &lt;div class=&#34;blog-section-code-icon&#34;&gt;&#xA;        &lt;img src=&#34;http://localhost:1313/images/copy.svg&#34; alt=&#34;Copy&#34; onclick=&#34;copyCode(this)&#34;&gt;&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&lt;h3 class=&#34;blog-heading-3&#34;&gt;&#xA;    Hugo Module&#xA;&lt;/h3&gt;&lt;p&gt;Add to your &lt;code&gt;hugo.toml&lt;/code&gt;:&lt;/p&gt;&#xA;&lt;div class=&#34;blog-section-code&#34;&gt;&#xA;    &lt;div class=&#34;blog-section-code-text&#34;&gt;[module]&#xA;  [[module.imports]]&#xA;    path = &amp;#34;github.com/perpetrator1/hugo-starter-kit&amp;#34;&lt;/div&gt;&#xA;    &lt;div class=&#34;blog-section-code-icon&#34;&gt;&#xA;        &lt;img src=&#34;http://localhost:1313/images/copy.svg&#34; alt=&#34;Copy&#34; onclick=&#34;copyCode(this)&#34;&gt;&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&lt;h3 class=&#34;blog-heading-3&#34;&gt;&#xA;    Direct Download&#xA;&lt;/h3&gt;&lt;p&gt;Download the latest release and extract it into your &lt;code&gt;themes/&lt;/code&gt; directory.&lt;/p&gt;&#xA;&lt;h2 class=&#34;blog-heading-2&#34;&gt;&#xA;    Configuration&#xA;&lt;/h2&gt;&lt;p&gt;The theme is highly configurable through your &lt;code&gt;hugo.toml&lt;/code&gt; file. Check the example configuration to see all available options.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Markdown Syntax Guide</title>
+      <link>http://localhost:1313/posts/markdown-syntax/</link>
+      <pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/markdown-syntax/</guid>
+      <description>&lt;p&gt;This post demonstrates the markdown rendering capabilities of the Starter Kit theme.&lt;/p&gt;&#xA;&lt;h2 class=&#34;blog-heading-2&#34;&gt;&#xA;    Headings&#xA;&lt;/h2&gt;&lt;p&gt;You can use headings from h1 to h3. Each gets its own styling via the render hooks.&lt;/p&gt;&#xA;&lt;h3 class=&#34;blog-heading-3&#34;&gt;&#xA;    This is an h3&#xA;&lt;/h3&gt;&lt;h2 class=&#34;blog-heading-2&#34;&gt;&#xA;    Links&#xA;&lt;/h2&gt;&lt;p&gt;Here&amp;rsquo;s a link to &lt;a href=&#34;https://gohugo.io/documentation/&#34; class=&#34;blog-link&#34;  target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; &gt;Hugo documentation&lt;/a&gt; — external links automatically open in a new tab.&lt;/p&gt;&#xA;&lt;p&gt;And here&amp;rsquo;s an &lt;a href=&#34;http://localhost:1313/&#34; class=&#34;blog-link&#34; &gt;internal link&lt;/a&gt; that stays in the same tab.&lt;/p&gt;&#xA;&lt;h2 class=&#34;blog-heading-2&#34;&gt;&#xA;    Blockquotes&#xA;&lt;/h2&gt;&lt;div class=&#34;blog-quote&#34;&gt;&lt;p&gt;&amp;ldquo;The only way to do great work is to love what you do.&amp;rdquo; — Steve Jobs&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why I Love Monospace Fonts</title>
+      <link>http://localhost:1313/posts/monospace-fonts/</link>
+      <pubDate>Fri, 05 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/monospace-fonts/</guid>
+      <description>&lt;p&gt;There&amp;rsquo;s something deeply satisfying about a well-set monospace font. Every character occupies the same width, creating a rhythm and structure that feels both technical and artistic.&lt;/p&gt;&#xA;&lt;h2 class=&#34;blog-heading-2&#34;&gt;&#xA;    The Appeal&#xA;&lt;/h2&gt;&lt;p&gt;Monospace fonts bring a certain honesty to text. There&amp;rsquo;s no kerning trickery, no variable widths to distract. What you see is what you get.&lt;/p&gt;&#xA;&lt;h2 class=&#34;blog-heading-2&#34;&gt;&#xA;    Geist Mono&#xA;&lt;/h2&gt;&lt;p&gt;This theme uses &lt;a href=&#34;https://vercel.com/font&#34; class=&#34;blog-link&#34;  target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; &gt;Geist Mono&lt;/a&gt; as its primary typeface. It&amp;rsquo;s clean, readable, and feels right at home on a developer&amp;rsquo;s blog.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WHO AM I?</title>
+      <link>http://localhost:1313/about-me/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about-me/</guid>
+      <description>&lt;p&gt;Hey there! This is an example about page for the Starter Kit Hugo theme.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;I&amp;rsquo;m a developer who loves building things on the web.&lt;/li&gt;&#xA;&lt;li&gt;I enjoy writing about technology, design, and random thoughts.&lt;/li&gt;&#xA;&lt;li&gt;Open source enthusiast and Linux user.&lt;/li&gt;&#xA;&lt;li&gt;When I&amp;rsquo;m not coding, I&amp;rsquo;m probably reading, walking, or listening to music.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Feel free to customize this page with your own introduction!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

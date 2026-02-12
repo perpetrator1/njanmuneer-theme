@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Journal on Starter Kit</title>
+    <link>http://localhost:1313/journal/</link>
+    <description>Recent content in Journal on Starter Kit</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 18 Dec 2025 09:00:00 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/journal/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>journal-entry-3</title>
+      <link>http://localhost:1313/journal/entry-3/</link>
+      <pubDate>Thu, 18 Dec 2025 09:00:00 +0530</pubDate>
+      <guid>http://localhost:1313/journal/entry-3/</guid>
+      <description>&lt;p&gt;Started reading about the history of monospace fonts. Turns out typewriters are the reason we have them. Every key needed the same width so the carriage could advance uniformly. What started as a mechanical constraint became an aesthetic choice. I love that.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>journal-entry-2</title>
+      <link>http://localhost:1313/journal/entry-2/</link>
+      <pubDate>Wed, 17 Dec 2025 14:15:00 +0530</pubDate>
+      <guid>http://localhost:1313/journal/entry-2/</guid>
+      <description>&lt;p&gt;Rain and chai. That&amp;rsquo;s it. That&amp;rsquo;s the thought of the day.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>journal-entry-1</title>
+      <link>http://localhost:1313/journal/entry-1/</link>
+      <pubDate>Tue, 16 Dec 2025 10:30:00 +0530</pubDate>
+      <guid>http://localhost:1313/journal/entry-1/</guid>
+      <description>&lt;p&gt;Sometimes the best code is the code you don&amp;rsquo;t write. Spent the afternoon refactoring and ended up deleting more lines than I added. It felt like cleaning a messy room — cathartic.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

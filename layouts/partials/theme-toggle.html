@@ -1,0 +1,35 @@
+<script>
+    // Dark mode toggle functionality
+    document.addEventListener('DOMContentLoaded', function () {
+        const themeToggle = document.querySelector('.theme-toggle');
+        const root = document.documentElement;
+
+        if (themeToggle) {
+            themeToggle.addEventListener('click', function () {
+                const isDark = root.classList.contains('dark-mode');
+                const isLight = root.classList.contains('light-mode');
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+                if (isDark) {
+                    // Currently dark (manual) -> go light
+                    root.classList.remove('dark-mode');
+                    root.classList.add('light-mode');
+                    localStorage.setItem('theme', 'light');
+                } else if (isLight) {
+                    // Currently light (manual) -> go dark
+                    root.classList.remove('light-mode');
+                    root.classList.add('dark-mode');
+                    localStorage.setItem('theme', 'dark');
+                } else if (prefersDark) {
+                    // System dark, no manual override -> go light
+                    root.classList.add('light-mode');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    // System light, no manual override -> go dark
+                    root.classList.add('dark-mode');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+        }
+    });
+</script>

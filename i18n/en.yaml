@@ -1,0 +1,18 @@
+- id: latest
+  translation: "LATEST"
+- id: minuteRead
+  translation: "Minute Read"
+- id: nextPage
+  translation: "> NEXT PAGE"
+- id: moreBlogs
+  translation: "> MORE BLOGS"
+- id: journalArchive
+  translation: "> JOURNAL ARCHIVE"
+- id: whoAmI
+  translation: "> WHO AM I?"
+- id: madeWith
+  translation: "Made with"
+- id: licensedUnder
+  translation: "Licensed under"
+- id: getInTouch
+  translation: "GET IN TOUCH"

@@ -1,0 +1,4 @@
+<div class="blog-section-image">
+    <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}" {{ end }}>
+    {{ with .Text }}<p>{{ . }}</p>{{ end }}
+</div>

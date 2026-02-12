@@ -1,0 +1,28 @@
+{{ define "head_css" }}
+{{ $style := resources.Get "css/blog.css" }}
+{{ if $style }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ end }}
+{{ end }}
+
+{{ define "main" }}
+<div class="header-bar">
+    <div class="theme-toggle">
+        <img src="/images/weird-circle.svg" alt="theme toggle">
+    </div>
+    <a href="/" class="greeting">{{ .Site.Params.singlePageGreeting | default "READING..." }}</a>
+</div>
+<div class="blog-section">
+    <div class="blog-header">
+        <div class="blog-title">{{ .Title }}</div>
+        <div class="blog-header-meta">
+            <span>{{ .Date.Format "02 Jan 2006" | upper }}</span>
+            <span>/</span>
+            <span>{{ .ReadingTime }} {{ i18n "minuteRead" }}</span>
+        </div>
+    </div>
+    <div class="blog-content">
+        {{ .Content }}
+    </div>
+</div>
+{{ end }}

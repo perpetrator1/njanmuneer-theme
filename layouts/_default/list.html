@@ -1,0 +1,42 @@
+{{ define "head_css" }}
+{{ with .Params.custom_css }}
+<link rel="stylesheet" href="{{ . | relURL }}">
+{{ end }}
+{{ end }}
+
+{{ define "main" }}
+<div class="blog-header">
+    <div class="theme-toggle">
+        <img src="/images/weird-circle.svg" alt="theme toggle">
+    </div>
+    <a href="/" class="greeting">{{ .Site.Params.listPageGreeting | default "ALL POSTS" }}</a>
+</div>
+<div class="blogs-section">
+    <div class="blog-section-heading-wrapper">
+        <div class="blog-section-heading">{{ .Title | upper }}</div>
+    </div>
+
+    {{ range .Paginator.Pages }}
+    <div class="blog-list">
+        <div class="blog-card">
+            <a href="{{ .RelPermalink }}" class="blog-title">{{ .Title }}</a>
+            <div class="blog-excerpt">{{ .Summary | truncate 200 }}</div>
+            <div class="blog-meta">
+                <div class="blog-date">{{ .Date.Format "02 JAN 2006" }}</div>
+                <span style="color: var(--color-secondary-text);">/</span>
+                <div class="blog-read-time">{{ .ReadingTime }} {{ i18n "minuteRead" }}</div>
+                {{ if eq .Date.Year now.Year }}
+                <span style="color: var(--color-secondary-text);">/</span>
+                <span class="meta-tag">{{ i18n "latest" }}</span>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+    {{ end }}
+</div>
+<div class="read-more-wrapper">
+    {{ if .Paginator.HasNext }}
+    <div class="read-more"><a href="{{ .Paginator.Next.URL }}">{{ i18n "nextPage" }}</a></div>
+    {{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,70 @@
+{{- $title := .Title -}}
+{{- $description := "" -}}
+{{- $image := "" -}}
+{{- $url := .Permalink -}}
+{{- $siteName := .Site.Title -}}
+
+{{- /* Generate description from content (first 150 characters) */ -}}
+{{- if .Description -}}
+{{- $description = .Description -}}
+{{- else if .Summary -}}
+{{- $description = .Summary | plainify | truncate 150 -}}
+{{- else if .Content -}}
+{{- $description = .Content | plainify | truncate 150 -}}
+{{- end -}}
+
+{{- /* Extract first image from content */ -}}
+{{- if .Content -}}
+{{- $images := findRE `<img[^>]+src="([^">]+)"` .Content 1 -}}
+    {{- if $images -}}
+    {{- range $images -}}
+    {{- $src := . | replaceRE `.*src="([^">]+)".*` "$1" -}}
+    {{- if hasPrefix $src "/" -}}
+    {{- $image = printf "%s%s" $.Site.BaseURL (strings.TrimPrefix "/" $src) -}}
+    {{- else -}}
+    {{- $image = $src -}}
+    {{- end -}}
+    {{- end -}}
+    {{- end -}}
+    {{- end -}}
+
+    {{- /* Fallback to default image if configured */ -}}
+    {{- if not $image -}}
+    {{- with .Site.Params.defaultImage -}}
+    {{- $image = . -}}
+    {{- end -}}
+    {{- end -}}
+
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="{{ $title }}">
+    <meta name="description" content="{{ $description }}">
+
+    <!-- Open Graph (works for Facebook, WhatsApp, Telegram, LinkedIn, Twitter, etc.) -->
+    <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ $url }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $description }}">
+    {{- if $image }}
+    <meta property="og:image" content="{{ $image }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    {{- end }}
+    <meta property="og:site_name" content="{{ $siteName }}">
+
+    {{- if .IsPage }}
+    {{- /* Article specific metadata */ -}}
+    <meta property="article:published_time" content="{{ .Date.Format " 2006-01-02T15:04:05Z07:00" }}">
+    {{- with .Lastmod }}
+    <meta property="article:modified_time" content="{{ .Format " 2006-01-02T15:04:05Z07:00" }}">
+    {{- end }}
+    {{- with .Params.author }}
+    <meta property="article:author" content="{{ . }}">
+    {{- end }}
+    {{- end }}
+
+    <!-- Twitter Card (optional, falls back to Open Graph if not present) -->
+    <meta name="twitter:card" content="{{ if $image }}summary_large_image{{ else }}summary{{ end }}">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="{{ $url }}">

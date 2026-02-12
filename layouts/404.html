@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="header-bar">
+    <div class="theme-toggle">
+        <img src="/images/weird-circle.svg" alt="theme toggle">
+    </div>
+    <a href="/" class="greeting">{{ .Site.Params.singlePageGreeting | default "READING..." }}</a>
+</div>
+<div class="section">
+    <div class="section-content" style="padding: 40px 0; text-align: center;">
+        <div class="section-heading" style="display: inline-block;">404</div>
+        <div class="section-text" style="margin-top: 20px;">
+            Page not found. <a href="/" class="link-underlined">Go home</a>.
+        </div>
+    </div>
+</div>
+{{ end }}

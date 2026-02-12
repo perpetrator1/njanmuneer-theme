@@ -1,0 +1,46 @@
+{{ define "head_css" }}
+{{ $style := resources.Get "css/journal-archive.css" }}
+{{ if $style }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ end }}
+{{ end }}
+
+{{ define "main" }}
+<div class="body-container">
+    <div class="journal-header">
+        <div class="theme-toggle">
+            <img src="/images/weird-circle.svg" alt="theme toggle">
+        </div>
+        <a href="/" class="greeting">{{ .Site.Params.singlePageGreeting | default "READING..." }}</a>
+    </div>
+    <div class="journal-section">
+        <div class="journal-section-header-wrapper">
+            <div class="journal-section-header">{{ .Title | upper }}</div>
+        </div>
+
+        {{ $paginator := .Paginate (sort .Pages "Date" "desc") }}
+        {{ range $index, $page := $paginator.Pages }}
+        <div class="journal-section-content">
+            <div class="journal-section-text">
+                {{ $page.Content }}
+            </div>
+            <div class="journal-section-meta">
+                <span class="meta-date">{{ $page.Date.Format "02 Jan 2006" | upper }}</span>
+                <span class="meta-separator">/</span>
+                <span class="meta-time">{{ $page.Date.Format "15:04" }}</span>
+                {{ if and (eq $paginator.PageNumber 1) (eq $index 0) }}
+                <span class="meta-separator">/</span>
+                <span class="meta-tag">{{ i18n "latest" }}</span>
+                {{ end }}
+            </div>
+        </div>
+        {{ end }}
+    </div>
+</div>
+
+<div class="read-more-wrapper">
+    {{ if $paginator.HasNext }}
+    <div class="read-more"><a href="{{ $paginator.Next.URL }}">{{ i18n "nextPage" }}</a></div>
+    {{ end }}
+</div>
+{{ end }}
